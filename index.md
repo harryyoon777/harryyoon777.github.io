@@ -121,40 +121,35 @@ Computer Vision and Robotics
     <td width="70%">
       <strong>PanoSeg3R: Feed-Forward 3D Semantic Segmentation for Panoramic Images with an Automatic Data Curation Pipeline</strong> <br/> 
       <strong>Heechan Yoon</strong>, Dongki Jung, Phuc Nguyen, Ming Lin, Dinesh Manocha<br/>
+      <span style="color: green">AAAI 2027</span><br/>
       <a href="/PanoSeg3R/">[Project]</a>
-      <a href="https://arxiv.org/pdf/2609.22687">[arxiv]</a>
-      <br>
-      We present PanoSeg3R, a feed-forward framework for 3D panoramic semantic segmentation.
+      <a href="https://arxiv.org/pdf/2609.22687">[arXiv]</a><br>
+      A feed-forward framework and a data-curation pipeline for panoramic 3D semantic segmentation.
     </td> 
   </tr>
 </table>
-
 
 <table style="background-color:#F1F7FC">
   <tr>
-    <td style="text-align:left;vertical-align:top;padding-top:1%;padding-left:1%;" width="25%">    <img src="/images/publications/NeRF_for_transparent.jpg" align="left" width="250" style="cursor:pointer" onclick="window.open(this.src)"/>    </td>
+    <td style="text-align:left;vertical-align:top;padding-top:1%;padding-left:1%;" width="25%">    <img src="/images/publications/drift_dam_break.gif" align="left" width="250" style="cursor:pointer" onclick="window.open(this.src)"/>    </td>
     <td width="70%">
-      <strong>Neural Radiance Fields for Transparent Object Using Visual Hull</strong> <br/> 
-      <strong>Heechan Yoon</strong>, Seungkyu Lee<br/>
-      <span style="color: green">IEEE BigComp 2024 </span> <strong></strong><br/>
-      <a href="https://arxiv.org/abs/2312.08118">[arXiv]</a>
-      <br>
-      We model refraction through transparent objects by correcting NeRF rays using Snell’s law.
+      <strong>DRiFT: Differentiable Grid-Based Rigid-Fluid Coupling for Training and Control</strong> <br/> 
+      Shrey Jayeshbhai Patel, Samuel Audia, <strong>Heechan Yoon</strong>, Bo Zhu, Rahul Narain, Ming Lin<br/>
+      <span style="color: green">Under Review, 2026</span><br/>
+      An end-to-end differentiable grid-based fluid simulator with two-way rigid-body coupling and fast adjoint gradients.
     </td> 
   </tr>
 </table>
-
 
 <table style="background-color:#F1F7FC">
   <tr>
     <td style="text-align:left;vertical-align:top;padding-top:1%;padding-left:1%;" width="25%">    <img src="/images/publications/reflection_remove.png" align="left" width="250" style="cursor:pointer" onclick="window.open(this.src)"/>    </td>
     <td width="70%">
-      <strong>Single Image Reflection Removal with Reflection Intensity Prior Knowledge</strong> <br/> 
-      Dongshen Han, Seungkyu Lee, Chaoning Zhang, <strong>Heechan Yoon</strong>, Hyukmin Kwon, HyunCheol Kim, HyonGon Choo<br/>
-      <a href="https://arxiv.org/abs/2312.03798">[arXiv]</a>
-      <br>
+      <strong>Single Image Reflection Removal with Patch Reflectance Prior</strong> <br/> 
+      Dongshen Han, <strong>Heechan Yoon</strong>, Hyukmin Kwon, HyunCheol Kim, HyonGon Choo, Seungkyu Lee, Chaoning Zhang<br/>
+      <span style="color: green">Information Sciences 2026</span><br/>
+      <a href="https://arxiv.org/abs/2312.03798">[arXiv]</a><br>
       Single image reflection removal.
-
     </td> 
   </tr>
 </table>
@@ -164,9 +159,23 @@ Computer Vision and Robotics
     <td style="text-align:left;vertical-align:top;padding-top:1%;padding-left:1%;" width="25%">    <img src="/images/publications/transparent_segment.jpg" align="left" width="250" style="cursor:pointer" onclick="window.open(this.src)"/>    </td>
     <td width="70%">
       <strong>Internal-External Boundary Attention Fusion for Glass Surface Segmentation</strong> <br/> 
-      Dongshen Han, Seungkyu Lee, <strong>Heechan Yoon</strong>, Hyukmin Kwon, Hyun-Cheol Kim, Hyon-Gon Choo<br/>
-      <br>
-      Detecting glass regions from a single-color image
+      Dongshen Han, <strong>Heechan Yoon</strong>, Hyukmin Kwon, Hyun-Cheol Kim, Hyon-Gon Choo, Seungkyu Lee, Chaoning Zhang<br/>
+      <span style="color: green">Neural Networks 2025</span><br/>
+      <a href="https://arxiv.org/pdf/2307.00212">[arXiv]</a><br>
+      Detecting glass regions from a single RGB image
+    </td> 
+  </tr>
+</table>
+
+<table style="background-color:#F1F7FC">
+  <tr>
+    <td style="text-align:left;vertical-align:top;padding-top:1%;padding-left:1%;" width="25%">    <img src="/images/publications/NeRF_for_transparent.jpg" align="left" width="250" style="cursor:pointer" onclick="window.open(this.src)"/>    </td>
+    <td width="70%">
+      <strong>Neural Radiance Fields for Transparent Object Using Visual Hull</strong> <br/> 
+      <strong>Heechan Yoon</strong>, Seungkyu Lee<br/>
+      <span style="color: green">IEEE BigComp 2024</span><br/>
+      <a href="https://arxiv.org/abs/2312.08118">[arXiv]</a><br>
+      Novel view synthesis of transparent objects by refracting NeRF rays.
     </td> 
   </tr>
 </table>
@@ -175,14 +184,13 @@ Computer Vision and Robotics
   <tr>
     <td style="text-align:left;vertical-align:top;padding-top:1%;padding-left:1%;" width="25%">    <img src="/images/publications/capstone.gif" align="left" width="250" style="cursor:pointer" onclick="window.open(this.src)"/>    </td>
     <td width="70%">
-    <strong>Virtual Puppet Control using 2D video Hand Tracking and Facial Emotion Recognition</strong> <br/> 
-     Jueun Mun*, Gangyeon Go*, <strong>Heechan Yoon*</strong>, Yewon Han*, Seungkyu Lee.<br>
-     <br>
-     Puppet control using finger movements and hand gestures.
+      <strong>Virtual Puppet Control using 2D video Hand Tracking and Facial Emotion Recognition</strong> <br/> 
+      Jueun Mun*, Gangyeon Go*, <strong>Heechan Yoon*</strong>, Yewon Han*, Seungkyu Lee<br/>
+      <span style="color: green">Korean Information Science Society Conference (KSC) 2022</span><br/>
+      Puppet control using finger movements and hand gestures.
     </td> 
   </tr>
 </table>
-
 
 
 <br>
