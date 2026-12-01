@@ -134,7 +134,7 @@ Computer Vision and Robotics
     <td style="text-align:left;vertical-align:top;padding-top:1%;padding-left:1%;" width="25%">    <img src="/images/publications/drift_dam_break.gif" align="left" width="250" style="cursor:pointer" onclick="window.open(this.src)"/>    </td>
     <td width="70%">
       <strong>DRiFT: Differentiable Grid-Based Rigid-Fluid Coupling for Training and Control</strong> <br/> 
-      Shrey Jayeshbhai Patel, Samuel Audia, <strong>Heechan Yoon</strong>, Bo Zhu, Rahul Narain, Ming Lin<br/>
+      Shrey Patel, Samuel Audia, <strong>Heechan Yoon</strong>, Bo Zhu, Rahul Narain, Ming Lin<br/>
       <span style="color: green">Under Review, 2026</span><br/>
       An end-to-end differentiable grid-based fluid simulator with two-way rigid-body coupling and fast adjoint gradients.
     </td> 
@@ -159,7 +159,7 @@ Computer Vision and Robotics
     <td style="text-align:left;vertical-align:top;padding-top:1%;padding-left:1%;" width="25%">    <img src="/images/publications/transparent_segment.jpg" align="left" width="250" style="cursor:pointer" onclick="window.open(this.src)"/>    </td>
     <td width="70%">
       <strong>Internal-External Boundary Attention Fusion for Glass Surface Segmentation</strong> <br/> 
-      Dongshen Han, <strong>Heechan Yoon</strong>, Hyukmin Kwon, Hyun-Cheol Kim, Hyon-Gon Choo, Seungkyu Lee, Chaoning Zhang<br/>
+      Dongshen Han, <strong>Heechan Yoon</strong>, Hyukmin Kwon, HyunCheol Kim, HyonGon Choo, Seungkyu Lee, Chaoning Zhang<br/>
       <span style="color: green">Neural Networks 2025</span><br/>
       <a href="https://arxiv.org/pdf/2307.00212">[arXiv]</a><br>
       Detecting glass regions from a single RGB image
