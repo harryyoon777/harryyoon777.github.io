@@ -117,6 +117,18 @@ Computer Vision and Robotics
 
 <table style="background-color:#F1F7FC">
   <tr>
+    <td style="text-align:left;vertical-align:top;padding-top:1%;padding-left:1%;" width="25%">    <video src="/images/publications/deformtrace_teaser.mp4" poster="/images/publications/deformtrace_teaser_poster.jpg" width="250" autoplay loop muted playsinline></video>    </td>
+    <td width="70%">
+      <strong>DeformTrace: Learning Joint Action and Non-Rigid 3D Trace Prediction through an Automatic Demonstration Generation Pipeline</strong> <br/> 
+      <strong>Heechan Yoon</strong>, Dongki Jung, Aayush Talreja, Dinesh Manocha<br/>
+      <span style="color: green">Under Review, 2026</span><br/>
+      We introduce DeformTrace, jointly generating robot actions and deformable object motion.
+    </td> 
+  </tr>
+</table>
+
+<table style="background-color:#F1F7FC">
+  <tr>
     <td style="text-align:left;vertical-align:top;padding-top:1%;padding-left:1%;" width="25%">    <img src="/images/publications/panoseg3r_teaser.png" align="left" width="250" style="cursor:pointer" onclick="window.open(this.src)"/>    </td>
     <td width="70%">
       <strong>PanoSeg3R: Feed-Forward 3D Semantic Segmentation for Panoramic Images with an Automatic Data Curation Pipeline</strong> <br/> 
